@@ -1,0 +1,25 @@
+<head>
+  <title>Todo App</title>
+</head>
+
+<script>
+  function onPress() {
+    fetch("http://localhost:3000/todos", {
+      method: "GET",
+    }).then((resp) => {
+      resp.json().then((data) => {
+        console.log(data);
+      });
+    });
+  }
+</script>
+
+<body>
+  Todo title
+  <input type="text" id="title" />
+  <br />
+  Todo description
+  <input type="text" id="description" />
+  <br /><br />
+  <button onclick="onPress()">send todo</button>
+</body>

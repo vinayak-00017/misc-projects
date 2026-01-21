@@ -1,0 +1,144 @@
+# Dependencies
+node_modules/
+bower_components/
+jspm_packages/
+package-lock.json
+
+# Python
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+coverage/
+*.lcov
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.temp/
+.tmp/
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.out
+*.a
+
+# Java
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+target/
+
+# Go
+*.test
+*.out
+vendor/
+
+# Rust
+target/
+Cargo.lock
+
+# C/C++
+*.i
+*.ii
+*.s
+*.su
+*.gch
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificates and Keys (IMPORTANT!)
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# Large binary files
+*.deb
+*.rpm
+*.dmg
+*.iso
+*.tar
+*.tar.bz2
+*.tar.gz
+*.tgz
+*.zip
+
+# Lock files (optional - uncomment if you want to ignore)
+# bun.lockb
+# pnpm-lock.yaml
+# yarn.lock
